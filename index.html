@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CronoTimer - Seu tempo, Suas Regras</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <section class="Icon_display">
+            <a href="http://">
+                <img src="assets/icone.svg" alt="Ícone" width="24" height="24" />
+            </a>
+        </section>
+        <nav class="linksNav" aria-label="Navegação principal">
+            <a href="#stopwatch" class="nav-link active">Cronômetro</a>
+            <a href="#timer" class="nav-link">Timer</a>
+            <a href="#history" class="nav-link">Histórico</a>
+        </nav>
+    </header> 
+    <main>
+        <div>
+            <div>
+                <p id="#display_dd">00</p><span>dd</span>
+            </div>
+                <p>:</p>
+            <div>
+                <p id="#display_hh"></p>00</p><span>hh</span>
+            </div>
+                <p>:</p>
+            <div>
+                <p id="#display_mm"></p>00</p><span>mm</span>
+            </div>
+                <p>:</p>
+            <div>
+                <p id="#display_ss"></p>00</p><span>mm</span>
+            </div>
+                <p>:</p>
+            <div>
+                <p id="#display_ml"></p>00</p><span>ml</span>
+            </div>
+        </div>
+        <nav>
+            <button id="startTimer">INICIAR</button>
+            <button id="returnTimer">RETOMAR</button>
+            <button id="pauseTimer">PAUSAR</button>
+            <button id="resetTimer">ZERAR</button>
+            <button id="printTimer">MARCAR</button>
+        </nav>
+        <section>
+            <span>
+                Histórico de Marcadores
+            </span>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 TavDevZ| Otávio Santos - Desenvolvedor FullStack</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="/src/js/timer.js"></script>
+    <script src="/src/js/utils.js"></script>
+</body>
+</html>
