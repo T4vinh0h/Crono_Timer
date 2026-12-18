@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,38 +22,39 @@
     </header> 
     <main>
         <div>
-            <div>
-                <p class="dd" id="display_numbers">00</p><span>dd</span>
+            <div class="display_clock">
+                <div class="dial_numbers">
+                    <p id="dd">00</p><span>dd</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="hh">00</p><span>hh</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="mm">00</p><span>mm</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="ss">00</p><span>ss</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="ml">00</p><span>ml</span>    
+                </div>
             </div>
-                <p>:</p>
-            <div>
-                <p class="hh" id="display_numbers"></p>00</p><span>hh</span>
-            </div>
-                <p>:</p>
-            <div>
-                <p class="mm" id="display_numbers"></p>00</p><span>mm</span>
-            </div>
-                <p>:</p>
-            <div>
-                <p class="ss" id="display_numbers"></p>00</p><span>mm</span>
-            </div>
-                <p>:</p>
-            <div>
-                <p class="ml" id="display_numbers"></p>00</p><span>ml</span>
-            </div>
+            <nav>
+                <button id="startTimer">INICIAR</button>
+                <button id="returnTimer">RETOMAR</button>
+                <button id="pauseTimer">PAUSAR</button>
+                <button id="resetTimer">ZERAR</button>
+                <button id="printTimer">MARCAR</button>
+            </nav>
         </div>
-        <nav>
-            <button id="startTimer">INICIAR</button>
-            <button id="returnTimer">RETOMAR</button>
-            <button id="pauseTimer">PAUSAR</button>
-            <button id="resetTimer">ZERAR</button>
-            <button id="printTimer">MARCAR</button>
-        </nav>
         <section>
             <span>
                 Histórico de Marcadores
             </span>
-
         </section>
     </main>
     <footer>
