@@ -26,7 +26,9 @@ function calcular(totalms) {
     const minCalc = Math.floor(totalms / 60000) % 60;
     const hrCalc = Math.floor(totalms / 3600000) % 24;
     const dayCalc = Math.floor(totalms / 86400000) % 30;
+    const yearCalc = Math.floor(totalms / 31536000000);
     return {
+        year: yearCalc,
         days: dayCalc,
         hours: hrCalc,
         minutes: minCalc,
