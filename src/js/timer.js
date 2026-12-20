@@ -114,6 +114,24 @@ function calcular(totalms) {
         console.log("🚩 MARCOU | Rodando?:", Boolean(timeTracker), "| ms:", tempoAtual, "| Texto:", listaHist.textContent);
     }
 
+    function clearTimer() {
+        clearInterval(timeTracker);
+        timeTracker = null;
+        tempoAcumulado = 0;
+          // Reseta os números exibidos na tela
+        milliseconds.textContent = "000";
+        seconds.textContent = "00";
+        minutes.textContent = "00";
+        hours.textContent = "00";
+        days.textContent = "00";
+        years.textContent = "00";
+          // Volta o texto do botão principal ao estado inicial
+        updateButtonState("initial");
+        listaHistorico.innerHTML = "";
+          // Conferir se logica esta correta no DevTools:
+        console.log("🔄 ZEROU | timeTracker:", timeTracker, "| tempoAcumulado:", tempoAcumulado, "| Itens na lista:", listaHistorico.children.length);
+    }
+
 // 4. Inicialização dos Eventos
 function initEventListeners() {
     btnStart.addEventListener("click", startTimer);
