@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CronoTimer - Timer</title>
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo-icon">⏱</div>
+            <div class="logo-text">Crono<span>Timer</span></div>
+        </div>
+        <nav class="linksNav" aria-label="Navegação principal">
+            <a href="index.html" class="nav-link">Cronômetro</a>
+            <a href="timer.html" class="nav-link active">Timer</a>
+        </nav>
+    </header> 
+    <main>
+        <div>
+            <h1 class="cronometro-title">Timer</h1>
+            
+            <!-- Seção Definir Timer (primeiro) -->
+            <div class="define-timer-section timer-setup">
+                <label for="timerInput">DEFINIR TIMER:</label>
+                <input type="text" id="timerInput" placeholder="00:00:00:00:00:00" maxlength="17">
+                <button id="confirmTimer">CONFIRMAR</button>
+            </div>
+
+            <div class="display_clock">
+                <div class="dial_numbers">
+                    <p id="yy">00</p><span>yy</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="dd">00</p><span>dd</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="hh">00</p><span>hh</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="mm">00</p><span>mm</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="ss">00</p><span>ss</span>
+                </div>
+                    <p>:</p>
+                <div class="dial_numbers">
+                    <p id="ml">000</p><span>ms</span>
+                </div>
+            </div>
+            <nav>
+                <button id="startTimer" class="hidden">INICIAR</button>
+                <button id="pauseTimer" class="hidden">PAUSAR</button>
+                <button id="resetTimer" class="hidden">ZERAR</button>
+                <button id="printTimer" class="hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6z"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+        <section id="history">
+            <span>Histórico de Marcadores</span>
+            <ul id="listaHistorico">
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 TavDevZ| Otávio Santos - Desenvolvedor FullStack</p>
+    </footer>
+
+    <script src="src/js/timer.js"></script>
+</body>
+</html>
