@@ -210,3 +210,134 @@ nav button:active {
     height: 20px;
     fill: var(--text-white);
 }
+
+/* Seção Definir Timer */
+.define-timer-section {
+    background-color: var(--accent-blue);
+    padding: 18px 25px;
+    border-radius: var(--border-radius);
+    width: 100%;
+    max-width: 450px;
+}
+
+.define-timer-section.timer-setup {
+    margin-bottom: 30px;
+}
+
+.define-timer-section label {
+    display: block;
+    color: var(--text-white);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.define-timer-section input {
+    width: 100%;
+    background-color: var(--bg-segment-dark);
+    border: none;
+    padding: 12px 14px;
+    border-radius: var(--border-radius);
+    color: var(--text-white);
+    font-size: 16px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.define-timer-section input::placeholder {
+    color: var(--text-gray);
+}
+
+.define-timer-section input:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.define-timer-section button {
+    width: 100%;
+    background-color: var(--bg-segment-dark);
+    color: var(--text-white);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.define-timer-section button:hover {
+    background-color: var(--bg-segment);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Seção Histórico de Marcadores */
+#history {
+    flex: 0 0 300px;
+    background-color: var(--bg-dark);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: column;
+    max-height: 500px;
+}
+
+#history span {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-white);
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #333;
+}
+
+#listaHistorico {
+    flex: 1;
+    overflow-y: auto;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#listaHistorico li {
+    background-color: var(--bg-segment-dark);
+    padding: 12px 14px;
+    border-radius: var(--border-radius);
+    color: var(--text-white);
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease;
+}
+
+#listaHistorico li:hover {
+    background-color: var(--bg-segment);
+}
+
+#listaHistorico li:empty {
+    display: none;
+}
+
+/* Scrollbar customizada */
+#listaHistorico::-webkit-scrollbar {
+    width: 6px;
+}
+
+#listaHistorico::-webkit-scrollbar-track {
+    background: var(--bg-darker);
+    border-radius: 3px;
+}
+
+#listaHistorico::-webkit-scrollbar-thumb {
+    background: var(--bg-segment);
+    border-radius: 3px;
+}
+
+#listaHistorico::-webkit-scrollbar-thumb:hover {
+    background: #444;
+}
