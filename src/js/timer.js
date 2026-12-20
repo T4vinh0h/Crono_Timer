@@ -84,9 +84,15 @@ function calcular(totalms) {
     }
 }
 
-
     function pauseTimer() {
-        clearInterval(timeTracker);
+        if (timeTracker) {
+            clearInterval(timeTracker);
+            timeTracker = null;
+            updateButtonState("paused");
+            tempoAcumulado += (Date.now() - click);
+        }
+          // Conferir se logica esta correta no DevTools:
+        console.log("⏸️ PAUSOU | timeTracker:", timeTracker, "| tempoAcumulado total (ms):", tempoAcumulado);
     }
 
 // 4. Inicialização dos Eventos
