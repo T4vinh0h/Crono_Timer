@@ -142,4 +142,7 @@ function initEventListeners() {
     btnPrint.addEventListener("click", printTimer);
     btnDefine.addEventListener("click", defineTimer);
 }
+
+// Inicializa no estado inicial
+updateButtonState("initial");
 initEventListeners();
