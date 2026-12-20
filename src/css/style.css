@@ -356,3 +356,58 @@ footer {
 footer p {
     margin: 0;
 }
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    main {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    #history {
+        flex: none;
+        width: 100%;
+        max-height: 350px;
+    }
+
+    .display_clock {
+        gap: 4px;
+    }
+
+    .dial_numbers {
+        min-width: 55px;
+        padding: 14px 10px 8px 10px;
+    }
+
+    .dial_numbers p {
+        font-size: 22px;
+    }
+
+    header {
+        padding: 15px 20px;
+    }
+
+    .logo-container {
+        gap: 10px;
+    }
+
+    .logo-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .logo-text {
+        font-size: 18px;
+    }
+
+    .linksNav {
+        gap: 6px;
+        padding: 5px;
+    }
+
+    .nav-link {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
