@@ -1,0 +1,18 @@
+/* Reset e Variáveis */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-dark: #1e1e1e;
+    --bg-darker: #0d0d0d;
+    --bg-segment: #2a2a2a;
+    --bg-segment-dark: #1f1f1f;
+    --text-white: #ffffff;
+    --text-gray: #888888;
+    --accent-blue: #0078d4;
+    --accent-blue-hover: #005a9e;
+    --border-radius: 8px;
+}
