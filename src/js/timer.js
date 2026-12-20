@@ -1,3 +1,4 @@
+const years = document.querySelector("#yy");
 const days = document.querySelector("#dd");
 const hours = document.querySelector("#hh");
 const minutes = document.querySelector("#mm");
@@ -9,6 +10,8 @@ const btnPause = document.querySelector("#pauseTimer");
 const btnReturn = document.querySelector("#returnTimer");
 const btnReset = document.querySelector("#resetTimer");
 const btnPrint = document.querySelector("#printTimer");
+const listaHistorico = document.querySelector("#listaHistorico");
+const btnDefine = document.querySelector("#defineTimer");
 
 const displayClock = document.querySelector(".display_clock");
 const dialNumbers = document.querySelectorAll(".dial_numbers");
