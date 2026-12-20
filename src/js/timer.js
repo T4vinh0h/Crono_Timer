@@ -62,6 +62,17 @@ function calcular(totalms) {
     };
 }
 
+    function showTime() {
+        const tempoDecorrido = tempoAcumulado + (Date.now() - click);
+        const calculoDevolvido = calcular(tempoDecorrido);
+            milliseconds.textContent = calculoDevolvido.milliseconds.toString().padStart(3, "0");
+            seconds.textContent = calculoDevolvido.seconds.toString().padStart(2, "0");
+            minutes.textContent = calculoDevolvido.minutes.toString().padStart(2, "0");
+            hours.textContent = calculoDevolvido.hours.toString().padStart(2, "0");
+            days.textContent = calculoDevolvido.days.toString().padStart(2, "0");
+            years.textContent = calculoDevolvido.year.toString().padStart(2, "0");
+    }
+
     function startTimer() {
         // Evita criar múltiplos intervalos se clicar em iniciar várias vezes
     if (!timeTracker) {
@@ -70,19 +81,6 @@ function calcular(totalms) {
     }
 }
 
-
-    function showTime() {
-        const tempoDecorrido = Date.now() - click;
-        const calculoDevolvido = calcular(tempoDecorrido);
-    console.log(new Date().toLocaleTimeString());
-    console.log(tempoDecorrido);
-    console.log(calculoDevolvido);
-    milliseconds.textContent = calculoDevolvido.milliseconds;
-    seconds.textContent = calculoDevolvido.seconds;
-    minutes.textContent = calculoDevolvido.minutes;
-    hours.textContent = calculoDevolvido.hours;
-    days.textContent = calculoDevolvido.days;
-}
 
     function pauseTimer() {
         clearInterval(timeTracker);
