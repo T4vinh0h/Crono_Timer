@@ -95,6 +95,25 @@ function calcular(totalms) {
         console.log("⏸️ PAUSOU | timeTracker:", timeTracker, "| tempoAcumulado total (ms):", tempoAcumulado);
     }
 
+    
+    function printTimer() {
+        const tempoAtual = timeTracker
+        ? tempoAcumulado + (Date.now() - click)
+        : tempoAcumulado;
+        const calculoDevolvido = calcular(tempoAtual);
+        const listaHist = document.createElement("li");
+            listaHist.textContent = [
+                calculoDevolvido.year.toString().padStart(2, "0"),
+                calculoDevolvido.days.toString().padStart(2, "0"),
+                calculoDevolvido.hours.toString().padStart(2, "0"),
+                calculoDevolvido.minutes.toString().padStart(2, "0"),
+                calculoDevolvido.seconds.toString().padStart(2, "0")
+            ].join(":") + "." + calculoDevolvido.milliseconds.toString().padStart(3, "0");
+            listaHistorico.appendChild(listaHist);
+          // Conferir se logica esta correta no DevTools:
+        console.log("🚩 MARCOU | Rodando?:", Boolean(timeTracker), "| ms:", tempoAtual, "| Texto:", listaHist.textContent);
+    }
+
 // 4. Inicialização dos Eventos
 function initEventListeners() {
     btnStart.addEventListener("click", startTimer);
