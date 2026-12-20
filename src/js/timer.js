@@ -76,8 +76,11 @@ function calcular(totalms) {
     function startTimer() {
         // Evita criar múltiplos intervalos se clicar em iniciar várias vezes
     if (!timeTracker) {
-        click = Date.now() 
+        click = Date.now();
         timeTracker = setInterval(showTime, 10);
+        updateButtonState("running");
+         // Conferir se logica esta correta no DevTools:
+         console.log("▶️ INICIOU/RETOMOU | click:", click, "| tempoAcumulado:", tempoAcumulado);
     }
 }
 
