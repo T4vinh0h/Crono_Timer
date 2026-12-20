@@ -4,25 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CronoTimer - Seu tempo, Suas Regras</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/src/css/style.css">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
-        <section class="Icon_display">
-            <a href="http://">
-                <img src="assets/icone.svg" alt="Ícone" width="24" height="24" />
-            </a>
-        </section>
+        <div class="logo-container">
+            <div class="logo-icon">⏱</div>
+            <div class="logo-text">Crono<span>Timer</span></div>
+        </div>
         <nav class="linksNav" aria-label="Navegação principal">
-            <a href="#stopwatch" class="nav-link active">Cronômetro</a>
-            <a href="#timer" class="nav-link">Timer</a>
-            <a href="#history" class="nav-link">Histórico</a>
+            <a href="index.html" class="nav-link active">Cronômetro</a>
+            <a href="timer.html" class="nav-link">Timer</a>
         </nav>
     </header> 
     <main>
         <div>
+            <h1 class="cronometro-title">Cronometro</h1>
             <div class="display_clock">
+                <div class="dial_numbers">
+                    <p id="yy">00</p><span>yy</span>
+                </div>
+                    <p>:</p>
                 <div class="dial_numbers">
                     <p id="dd">00</p><span>dd</span>
                 </div>
