@@ -131,6 +131,9 @@ function calcular(totalms) {
           // Conferir se logica esta correta no DevTools:
         console.log("🔄 ZEROU | timeTracker:", timeTracker, "| tempoAcumulado:", tempoAcumulado, "| Itens na lista:", listaHistorico.children.length);
     }
+    function defineTimer() {
+        
+    }
 
 // 4. Inicialização dos Eventos
 function initEventListeners() {
