@@ -163,3 +163,50 @@ main > div:first-child {
     text-transform: lowercase;
     font-weight: 400;
 }
+
+/* Botões de Controle */
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+nav button {
+    background-color: var(--accent-blue);
+    color: var(--text-white);
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 100px;
+    height: 42px;
+}
+
+nav button:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+nav button:active {
+    transform: scale(0.98);
+}
+
+/* Botão de Bandeira (Flag) com SVG */
+#printTimer {
+    background-color: var(--accent-blue);
+    padding: 12px 18px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#printTimer svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--text-white);
+}
