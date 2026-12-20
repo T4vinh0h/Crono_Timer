@@ -134,14 +134,12 @@ function calcular(totalms) {
     function defineTimer() {
         
     }
-
-// 4. Inicialização dos Eventos
+        // 4. Inicialização dos Eventos
 function initEventListeners() {
     btnStart.addEventListener("click", startTimer);
     btnPause.addEventListener("click", pauseTimer);
-    // btnReturn.addEventListener("click", returnTimer);
-    // btnDefine.addEventListener("click", defineTimer);
-    // btnReset.addEventListener("click", resetTimer);
-    // btnPrint.addEventListener("click", printTimer);
+    btnReset.addEventListener("click", clearTimer);
+    btnPrint.addEventListener("click", printTimer);
+    btnDefine.addEventListener("click", defineTimer);
 }
 initEventListeners();
