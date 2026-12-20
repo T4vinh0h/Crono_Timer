@@ -67,6 +67,10 @@ Crono_Timer/
 - [ ] Revisar caminhos relativos de CSS/JS para funcionar também sem servidor local.
 - [ ] Limpar/organizar os arquivos de rascunho (`main.js` e `src/js/utils.js`).
 
+## Licença
+
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
 ## Autor
 
 **Otávio Santos (TavDevZ)**
