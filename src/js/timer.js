@@ -20,6 +20,31 @@ let timeTracker = null;
 let tempoAcumulado = 0;
 let click;
 
+// Função para controlar visibilidade dos botões conforme estado
+function updateButtonState(state) {
+    btnStart.classList.remove("hidden");
+    btnPause.classList.remove("hidden");
+    btnReset.classList.remove("hidden");
+    btnPrint.classList.remove("hidden");
+
+    switch(state) {
+        case "initial":
+            btnPause.classList.add("hidden");
+            btnReset.classList.add("hidden");
+            btnPrint.classList.add("hidden");
+            btnStart.textContent = "INICIAR";
+            break;
+        case "running":
+            btnStart.classList.add("hidden");
+            btnPause.textContent = "PAUSAR";
+            break;
+        case "paused":
+            btnPause.classList.add("hidden");
+            btnStart.textContent = "RETOMAR";
+            break;
+    }
+}
+
 function calcular(totalms) {
     const msCalc = totalms % 1000;
     const secCalc = Math.floor(totalms / 1000) % 60;
